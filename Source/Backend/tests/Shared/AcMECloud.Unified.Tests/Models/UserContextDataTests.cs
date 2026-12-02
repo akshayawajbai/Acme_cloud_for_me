@@ -1,0 +1,120 @@
+namespace AcMECloud.Unified.Tests.Models
+{
+    /// <summary>
+    /// Tests for <see cref="UserContextData"/> and <see cref="UserDetails"/>: the signed-in user as the Auth service loads it.
+    /// </summary>
+    public class UserContextDataTests
+    {
+        [Fact]
+        public void New_NoValues_HasNoUserRowsAndIdZero()
+        {
+            var context = new UserContextData();
+
+            Assert.Empty(context.UserDetails);
+            Assert.Equal(0, context.UserId);
+        }
+
+        [Fact]
+        public void UserDetails_NoValues_HasEmptyTextsAndIsInactive()
+        {
+            var details = new UserDetails();
+
+            Assert.Equal(0, details.UserId);
+            Assert.Equal(string.Empty, details.UserName);
+            Assert.Equal(string.Empty, details.Email);
+            Assert.Equal(string.Empty, details.FirstName);
+            Assert.Equal(string.Empty, details.LastName);
+            Assert.Equal(0, details.RoleId);
+            Assert.Equal(string.Empty, details.RoleName);
+            Assert.False(details.IsActive);
+        }
+
+        [Fact]
+        public void UserDetails_FirstRow_IsTheSignedInUser()
+        {
+            var context = new UserContextData
+            {
+                UserId = 7,
+                UserDetails = [new UserDetails { UserId = 7, UserName = "maria", RoleId = 3, RoleName = "Administrator", IsActive = true }]
+            };
+
+            var signedIn = context.UserDetails.First();
+
+            Assert.Equal(context.UserId, signedIn.UserId);
+            Assert.Equal("maria", signedIn.UserName);
+            Assert.Equal(3, signedIn.RoleId);
+            Assert.True(signedIn.IsActive);
+        }
+
+        [Fact]
+        public void UserContextData_ClaimNames_MatchTheSessionFieldConstants()
+        {
+            Assert.Equal(nameof(UserDetails.UserId), Constant.SessionField.UserId);
+            Assert.Equal(nameof(UserDetails.UserName), Constant.SessionField.UserName);
+            Assert.Equal(nameof(UserDetails.Email), Constant.SessionField.Email);
+            Assert.Equal(nameof(UserDetails.FirstName), Constant.SessionField.FirstName);
+            Assert.Equal(nameof(UserDetails.LastName), Constant.SessionField.LastName);
+            Assert.Equal(nameof(UserDetails.RoleId), Constant.SessionField.RoleId);
+            Assert.Equal(nameof(UserDetails.HeadOfficeCode), Constant.SessionField.HeadOfficeCode);
+            Assert.Equal(nameof(UserDetails.BranchCode), Constant.SessionField.BranchCode);
+        }
+
+        [Fact]
+        public void FromClaims_NullPrincipal_GivesAnEmptyContext()
+        {
+            var context = UserContextData.FromClaims(null);
+
+            Assert.Equal(0, context.UserId);
+            Assert.Empty(context.UserDetails);
+        }
+
+        [Fact]
+        public void FromClaims_UnauthenticatedPrincipal_GivesAnEmptyContext()
+        {
+            var principal = new ClaimsPrincipal(new ClaimsIdentity([new Claim(Constant.SessionField.UserId, "7")]));
+
+            Assert.Equal(0, UserContextData.FromClaims(principal).UserId);
+        }
+
+        [Fact]
+        public void FromClaims_AuthenticatedPrincipal_ReadsEverySessionClaim()
+        {
+            var principal = new ClaimsPrincipal(new ClaimsIdentity(
+            [
+                new Claim(Constant.SessionField.UserId, "7"),
+                new Claim(Constant.SessionField.RoleId, "4"),
+                new Claim(Constant.SessionField.UserName, "maria@example.org"),
+                new Claim(Constant.SessionField.Email, "maria@example.org"),
+                new Claim(Constant.SessionField.FirstName, "Maria"),
+                new Claim(Constant.SessionField.LastName, "Gomez"),
+                new Claim(Constant.SessionField.HeadOfficeCode, "portal"),
+                new Claim(Constant.SessionField.BranchCode, "BR001")
+            ], "Bearer"));
+
+            var context = UserContextData.FromClaims(principal);
+
+            Assert.Equal(7, context.UserId);
+            Assert.Equal(4, context.RoleId);
+            var user = Assert.Single(context.UserDetails);
+            Assert.Equal(7, user.UserId);
+            Assert.Equal(4, user.RoleId);
+            Assert.Equal("maria@example.org", user.Email);
+            Assert.Equal("Maria", user.FirstName);
+            Assert.Equal("Gomez", user.LastName);
+            Assert.Equal("portal", user.HeadOfficeCode);
+            Assert.Equal("BR001", user.BranchCode);
+            Assert.True(user.IsActive);
+        }
+
+        [Fact]
+        public void FromClaims_MissingOrMalformedNumbers_GiveZero()
+        {
+            var principal = new ClaimsPrincipal(new ClaimsIdentity([new Claim(Constant.SessionField.UserId, "seven")], "Bearer"));
+
+            var context = UserContextData.FromClaims(principal);
+
+            Assert.Equal(0, context.UserId);
+            Assert.Equal(string.Empty, context.UserDetails.First().Email);
+        }
+    }
+}

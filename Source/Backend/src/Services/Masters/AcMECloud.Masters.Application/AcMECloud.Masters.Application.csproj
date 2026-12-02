@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>AcMECloud.Masters.Application</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AcMECloud.Masters.Infrastructure\AcMECloud.Masters.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\..\Shared\AcMECloud.Unified\AcMECloud.Unified.csproj" />
+  </ItemGroup>
+
+</Project>

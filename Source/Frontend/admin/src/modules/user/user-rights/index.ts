@@ -1,0 +1,5 @@
+export { userRightsRoutes } from './routes'
+export * from './types/UserRights.types'
+export * from './services/userRightsService'
+export * from './utils/userRightsUtils'
+export * from './validators/UserRights.validator'

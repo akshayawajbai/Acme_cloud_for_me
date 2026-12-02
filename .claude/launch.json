@@ -1,0 +1,41 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "sso-login-web",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "Source/Frontend/sso-login", "run", "dev", "--", "--no-open"],
+      "port": 5201
+    },
+    {
+      "name": "admin-web",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "Source/Frontend/admin", "run", "dev", "--", "--no-open"],
+      "port": 5202
+    },
+    {
+      "name": "head-office-web",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "Source/Frontend/head-office", "run", "dev", "--", "--no-open"],
+      "port": 5203
+    },
+    {
+      "name": "branch-office-web",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "Source/Frontend/branch-office", "run", "dev", "--", "--no-open"],
+      "port": 5204
+    },
+    {
+      "name": "gateway",
+      "runtimeExecutable": "dotnet",
+      "runtimeArgs": ["run", "--project", "Source/Backend/src/Gateway/AcMECloud.Gateway", "--no-launch-profile", "--urls", "http://localhost:5200"],
+      "port": 5200
+    },
+    {
+      "name": "auth-api",
+      "runtimeExecutable": "dotnet",
+      "runtimeArgs": ["run", "--project", "Source/Backend/src/Services/Auth/AcMECloud.Auth.API", "--no-launch-profile", "--urls", "http://localhost:5205"],
+      "port": 5205
+    }
+  ]
+}

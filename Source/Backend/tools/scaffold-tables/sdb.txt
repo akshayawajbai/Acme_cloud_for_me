@@ -1,0 +1,4 @@
+# Tables of AcmeCloud_SDB (the existing main database) that tools/scaffold-db.ps1 turns into entities of AcMECloudSdbDbContext
+# (Entities/Models/Sdb). One existing table name per line, exactly as it is in MySQL; # starts a comment.
+# Add a table when a migration phase starts to use it (and record it in .claude/architecture/{S}/database.md); never remove one that code still uses.
+# Leave the list empty to scaffold every table of the database.

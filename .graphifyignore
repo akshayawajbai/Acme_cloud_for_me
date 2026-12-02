@@ -1,0 +1,42 @@
+# What the Graphify code graph must NOT index. gitignore syntax, relative to the repository root.
+# Rules and background: Doc/Tooling/Graphify.md. Keep this file small and explain every group.
+
+# Planning outputs and documents. Claude reads these directly; indexing Markdown would call a model.
+.claude/
+Doc/
+*.md
+
+# Pipeline, deployment and tooling
+.github/
+deployment/
+scripts/
+
+# Secrets and per-environment configuration (all tracked in Git; never put these in a shared graph)
+appsettings*.json
+**/launchSettings.json
+*.pubxml
+.env*
+
+# Backend tests. In the reference project they were a third of all nodes and filled every query result before the real code appeared.
+# Tests mirror the source folders (backend-api-standards), so find them by path.
+Source/Backend/tests/
+
+# End-to-end scripts, database check scripts and performance plans. They redefine no code and their SQL would look like a
+# second definition of an object.
+Source/Tests/
+
+# Shared frontend code is copied into every app (rule F-15): index it once, in the reference app "admin".
+Source/Frontend/sso-login/src/app/
+Source/Frontend/head-office/src/app/
+Source/Frontend/branch-office/src/app/
+Source/Frontend/sso-login/src/designSystem/
+Source/Frontend/head-office/src/designSystem/
+Source/Frontend/branch-office/src/designSystem/
+
+# Build output and packages (also covered by .gitignore and Graphify's built-in skips; listed so the intent is explicit)
+bin/
+obj/
+node_modules/
+dist/
+.vs/
+serilogs/

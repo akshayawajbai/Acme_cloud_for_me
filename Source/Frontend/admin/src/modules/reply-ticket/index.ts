@@ -1,0 +1,5 @@
+export { replyTicketRoutes } from './routes'
+export * from './types/Ticket.types'
+export * from './services/ticketService'
+export * from './utils/ticketUtils'
+export * from './validators/Ticket.validator'

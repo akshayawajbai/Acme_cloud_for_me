@@ -1,0 +1,54 @@
+global using FluentValidation;
+
+global using Microsoft.AspNetCore.Authorization;
+global using Microsoft.AspNetCore.Mvc;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.Extensions.DependencyInjection.Extensions;
+global using Microsoft.Extensions.Options;
+
+global using AcMECloud.Core;
+global using AcMECloud.Core.Extension;
+global using AcMECloud.Auth.API;
+global using AcMECloud.Auth.API.Constants;
+global using AcMECloud.Auth.Application.Constants;
+global using AcMECloud.Auth.Infrastructure.Constants;
+global using AcMECloud.Auth.Application.Contracts.Access;
+global using AcMECloud.Auth.Application.Contracts.Authentication;
+global using AcMECloud.Auth.Application.Contracts.Profile;
+global using AcMECloud.Auth.Application.Contracts.Role;
+global using AcMECloud.Auth.Application.Contracts.User;
+global using AcMECloud.Auth.Application.Contracts.UserRights;
+global using AcMECloud.Auth.Application.Services.Access;
+global using AcMECloud.Auth.Application.Services.Authentication;
+global using AcMECloud.Auth.Application.Services.Profile;
+global using AcMECloud.Auth.Application.Services.Role;
+global using AcMECloud.Auth.Application.Services.User;
+global using AcMECloud.Auth.Application.Services.UserRights;
+global using AcMECloud.Auth.Infrastructure.Interfaces.Access;
+global using AcMECloud.Auth.Infrastructure.Interfaces.Authentication;
+global using AcMECloud.Auth.Infrastructure.Interfaces.Role;
+global using AcMECloud.Auth.Infrastructure.Interfaces.User;
+global using AcMECloud.Auth.Infrastructure.Interfaces.UserRights;
+global using AcMECloud.Auth.Infrastructure.Models.Input.Authentication;
+global using AcMECloud.Auth.Infrastructure.Models.Input.Profile;
+global using AcMECloud.Auth.Infrastructure.Models.Input.Role;
+global using AcMECloud.Auth.Infrastructure.Models.Input.User;
+global using AcMECloud.Auth.Infrastructure.Models.Input.UserRights;
+global using AcMECloud.Auth.Infrastructure.Repositories.Access;
+global using AcMECloud.Auth.Infrastructure.Repositories.Authentication;
+global using AcMECloud.Auth.Infrastructure.Repositories.Role;
+global using AcMECloud.Auth.Infrastructure.Repositories.User;
+global using AcMECloud.Auth.Infrastructure.Repositories.UserRights;
+global using AcMECloud.Persistence.Entities.Data;
+global using AcMECloud.Persistence.Handlers;
+global using AcMECloud.Persistence.HeadOffice;
+global using AcMECloud.Unified;
+global using AcMECloud.Unified.HeadOffice;
+global using AcMECloud.Unified.LegacyPassword;
+global using AcMECloud.Unified.MailService;
+global using AcMECloud.Unified.Services;
+
+global using Swashbuckle.AspNetCore.Annotations;
+global using Swashbuckle.AspNetCore.SwaggerGen;
+
+global using static AcMECloud.Unified.Constant;

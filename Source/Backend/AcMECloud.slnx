@@ -1,0 +1,162 @@
+<Solution>
+  <Folder Name="/src/Gateway/">
+    <Project Path="src/Gateway/AcMECloud.Gateway/AcMECloud.Gateway.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Auth/">
+    <Project Path="src/Services/Auth/AcMECloud.Auth.API/AcMECloud.Auth.API.csproj" />
+    <Project Path="src/Services/Auth/AcMECloud.Auth.Application/AcMECloud.Auth.Application.csproj" />
+    <Project Path="src/Services/Auth/AcMECloud.Auth.Infrastructure/AcMECloud.Auth.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Masters/">
+    <Project Path="src/Services/Masters/AcMECloud.Masters.API/AcMECloud.Masters.API.csproj" />
+    <Project Path="src/Services/Masters/AcMECloud.Masters.Application/AcMECloud.Masters.Application.csproj" />
+    <Project Path="src/Services/Masters/AcMECloud.Masters.Infrastructure/AcMECloud.Masters.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Finance/">
+    <Project Path="src/Services/Finance/AcMECloud.Finance.API/AcMECloud.Finance.API.csproj" />
+    <Project Path="src/Services/Finance/AcMECloud.Finance.Application/AcMECloud.Finance.Application.csproj" />
+    <Project Path="src/Services/Finance/AcMECloud.Finance.Infrastructure/AcMECloud.Finance.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Investments/">
+    <Project Path="src/Services/Investments/AcMECloud.Investments.API/AcMECloud.Investments.API.csproj" />
+    <Project Path="src/Services/Investments/AcMECloud.Investments.Application/AcMECloud.Investments.Application.csproj" />
+    <Project Path="src/Services/Investments/AcMECloud.Investments.Infrastructure/AcMECloud.Investments.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Budget/">
+    <Project Path="src/Services/Budget/AcMECloud.Budget.API/AcMECloud.Budget.API.csproj" />
+    <Project Path="src/Services/Budget/AcMECloud.Budget.Application/AcMECloud.Budget.Application.csproj" />
+    <Project Path="src/Services/Budget/AcMECloud.Budget.Infrastructure/AcMECloud.Budget.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Assets/">
+    <Project Path="src/Services/Assets/AcMECloud.Assets.API/AcMECloud.Assets.API.csproj" />
+    <Project Path="src/Services/Assets/AcMECloud.Assets.Application/AcMECloud.Assets.Application.csproj" />
+    <Project Path="src/Services/Assets/AcMECloud.Assets.Infrastructure/AcMECloud.Assets.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Payroll/">
+    <Project Path="src/Services/Payroll/AcMECloud.Payroll.API/AcMECloud.Payroll.API.csproj" />
+    <Project Path="src/Services/Payroll/AcMECloud.Payroll.Application/AcMECloud.Payroll.Application.csproj" />
+    <Project Path="src/Services/Payroll/AcMECloud.Payroll.Infrastructure/AcMECloud.Payroll.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Reports/">
+    <Project Path="src/Services/Reports/AcMECloud.Reports.API/AcMECloud.Reports.API.csproj" />
+    <Project Path="src/Services/Reports/AcMECloud.Reports.Application/AcMECloud.Reports.Application.csproj" />
+    <Project Path="src/Services/Reports/AcMECloud.Reports.Infrastructure/AcMECloud.Reports.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Utilities/">
+    <Project Path="src/Services/Utilities/AcMECloud.Utilities.API/AcMECloud.Utilities.API.csproj" />
+    <Project Path="src/Services/Utilities/AcMECloud.Utilities.Application/AcMECloud.Utilities.Application.csproj" />
+    <Project Path="src/Services/Utilities/AcMECloud.Utilities.Infrastructure/AcMECloud.Utilities.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Office/">
+    <Project Path="src/Services/Office/AcMECloud.Office.API/AcMECloud.Office.API.csproj" />
+    <Project Path="src/Services/Office/AcMECloud.Office.Application/AcMECloud.Office.Application.csproj" />
+    <Project Path="src/Services/Office/AcMECloud.Office.Infrastructure/AcMECloud.Office.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Migration/">
+    <Project Path="src/Services/Migration/AcMECloud.Migration.API/AcMECloud.Migration.API.csproj" />
+    <Project Path="src/Services/Migration/AcMECloud.Migration.Application/AcMECloud.Migration.Application.csproj" />
+    <Project Path="src/Services/Migration/AcMECloud.Migration.Infrastructure/AcMECloud.Migration.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Tools/">
+    <Project Path="src/Services/Tools/AcMECloud.Tools.API/AcMECloud.Tools.API.csproj" />
+    <Project Path="src/Services/Tools/AcMECloud.Tools.Application/AcMECloud.Tools.Application.csproj" />
+    <Project Path="src/Services/Tools/AcMECloud.Tools.Infrastructure/AcMECloud.Tools.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Tickets/">
+    <Project Path="src/Services/Tickets/AcMECloud.Tickets.API/AcMECloud.Tickets.API.csproj" />
+    <Project Path="src/Services/Tickets/AcMECloud.Tickets.Application/AcMECloud.Tickets.Application.csproj" />
+    <Project Path="src/Services/Tickets/AcMECloud.Tickets.Infrastructure/AcMECloud.Tickets.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Administration/">
+    <Project Path="src/Services/Administration/AcMECloud.Administration.API/AcMECloud.Administration.API.csproj" />
+    <Project Path="src/Services/Administration/AcMECloud.Administration.Application/AcMECloud.Administration.Application.csproj" />
+    <Project Path="src/Services/Administration/AcMECloud.Administration.Infrastructure/AcMECloud.Administration.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Common/">
+    <Project Path="src/Services/Common/AcMECloud.Common.API/AcMECloud.Common.API.csproj" />
+    <Project Path="src/Services/Common/AcMECloud.Common.Application/AcMECloud.Common.Application.csproj" />
+    <Project Path="src/Services/Common/AcMECloud.Common.Infrastructure/AcMECloud.Common.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Mapping/">
+    <Project Path="src/Services/Mapping/AcMECloud.Mapping.API/AcMECloud.Mapping.API.csproj" />
+    <Project Path="src/Services/Mapping/AcMECloud.Mapping.Application/AcMECloud.Mapping.Application.csproj" />
+    <Project Path="src/Services/Mapping/AcMECloud.Mapping.Infrastructure/AcMECloud.Mapping.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Shared/">
+    <Project Path="src/Shared/AcMECloud.Core/AcMECloud.Core.csproj" />
+    <Project Path="src/Shared/AcMECloud.Persistence/AcMECloud.Persistence.csproj" />
+    <Project Path="src/Shared/AcMECloud.Unified/AcMECloud.Unified.csproj" />
+  </Folder>
+  <Folder Name="/tests/Gateway/">
+    <Project Path="tests/Gateway/AcMECloud.Gateway.Tests/AcMECloud.Gateway.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/Services/Auth/">
+    <Project Path="tests/Services/Auth/AcMECloud.Auth.API.Tests/AcMECloud.Auth.API.Tests.csproj" />
+    <Project Path="tests/Services/Auth/AcMECloud.Auth.Application.Tests/AcMECloud.Auth.Application.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/Services/Masters/">
+    <Project Path="tests/Services/Masters/AcMECloud.Masters.API.Tests/AcMECloud.Masters.API.Tests.csproj" />
+    <Project Path="tests/Services/Masters/AcMECloud.Masters.Application.Tests/AcMECloud.Masters.Application.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/Services/Finance/">
+    <Project Path="tests/Services/Finance/AcMECloud.Finance.API.Tests/AcMECloud.Finance.API.Tests.csproj" />
+    <Project Path="tests/Services/Finance/AcMECloud.Finance.Application.Tests/AcMECloud.Finance.Application.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/Services/Investments/">
+    <Project Path="tests/Services/Investments/AcMECloud.Investments.API.Tests/AcMECloud.Investments.API.Tests.csproj" />
+    <Project Path="tests/Services/Investments/AcMECloud.Investments.Application.Tests/AcMECloud.Investments.Application.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/Services/Budget/">
+    <Project Path="tests/Services/Budget/AcMECloud.Budget.API.Tests/AcMECloud.Budget.API.Tests.csproj" />
+    <Project Path="tests/Services/Budget/AcMECloud.Budget.Application.Tests/AcMECloud.Budget.Application.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/Services/Assets/">
+    <Project Path="tests/Services/Assets/AcMECloud.Assets.API.Tests/AcMECloud.Assets.API.Tests.csproj" />
+    <Project Path="tests/Services/Assets/AcMECloud.Assets.Application.Tests/AcMECloud.Assets.Application.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/Services/Payroll/">
+    <Project Path="tests/Services/Payroll/AcMECloud.Payroll.API.Tests/AcMECloud.Payroll.API.Tests.csproj" />
+    <Project Path="tests/Services/Payroll/AcMECloud.Payroll.Application.Tests/AcMECloud.Payroll.Application.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/Services/Reports/">
+    <Project Path="tests/Services/Reports/AcMECloud.Reports.API.Tests/AcMECloud.Reports.API.Tests.csproj" />
+    <Project Path="tests/Services/Reports/AcMECloud.Reports.Application.Tests/AcMECloud.Reports.Application.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/Services/Utilities/">
+    <Project Path="tests/Services/Utilities/AcMECloud.Utilities.API.Tests/AcMECloud.Utilities.API.Tests.csproj" />
+    <Project Path="tests/Services/Utilities/AcMECloud.Utilities.Application.Tests/AcMECloud.Utilities.Application.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/Services/Office/">
+    <Project Path="tests/Services/Office/AcMECloud.Office.API.Tests/AcMECloud.Office.API.Tests.csproj" />
+    <Project Path="tests/Services/Office/AcMECloud.Office.Application.Tests/AcMECloud.Office.Application.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/Services/Migration/">
+    <Project Path="tests/Services/Migration/AcMECloud.Migration.API.Tests/AcMECloud.Migration.API.Tests.csproj" />
+    <Project Path="tests/Services/Migration/AcMECloud.Migration.Application.Tests/AcMECloud.Migration.Application.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/Services/Tools/">
+    <Project Path="tests/Services/Tools/AcMECloud.Tools.API.Tests/AcMECloud.Tools.API.Tests.csproj" />
+    <Project Path="tests/Services/Tools/AcMECloud.Tools.Application.Tests/AcMECloud.Tools.Application.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/Services/Tickets/">
+    <Project Path="tests/Services/Tickets/AcMECloud.Tickets.API.Tests/AcMECloud.Tickets.API.Tests.csproj" />
+    <Project Path="tests/Services/Tickets/AcMECloud.Tickets.Application.Tests/AcMECloud.Tickets.Application.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/Services/Administration/">
+    <Project Path="tests/Services/Administration/AcMECloud.Administration.API.Tests/AcMECloud.Administration.API.Tests.csproj" />
+    <Project Path="tests/Services/Administration/AcMECloud.Administration.Application.Tests/AcMECloud.Administration.Application.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/Services/Common/">
+    <Project Path="tests/Services/Common/AcMECloud.Common.API.Tests/AcMECloud.Common.API.Tests.csproj" />
+    <Project Path="tests/Services/Common/AcMECloud.Common.Application.Tests/AcMECloud.Common.Application.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/Services/Mapping/">
+    <Project Path="tests/Services/Mapping/AcMECloud.Mapping.API.Tests/AcMECloud.Mapping.API.Tests.csproj" />
+    <Project Path="tests/Services/Mapping/AcMECloud.Mapping.Application.Tests/AcMECloud.Mapping.Application.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/Shared/">
+    <Project Path="tests/Shared/AcMECloud.Core.Tests/AcMECloud.Core.Tests.csproj" />
+    <Project Path="tests/Shared/AcMECloud.Persistence.Tests/AcMECloud.Persistence.Tests.csproj" />
+    <Project Path="tests/Shared/AcMECloud.Unified.Tests/AcMECloud.Unified.Tests.csproj" />
+  </Folder>
+</Solution>

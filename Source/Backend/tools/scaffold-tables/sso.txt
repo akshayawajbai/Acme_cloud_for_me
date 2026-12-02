@@ -1,0 +1,4 @@
+# Tables of admin_portal (the existing user and sign-in database, Auth only) that tools/scaffold-db.ps1 turns into entities of
+# AcMECloudSsoDbContext (Entities/Models/Sso). One existing table name per line, exactly as it is in MySQL; # starts a comment.
+# Add a table when a migration phase starts to use it (and record it in .claude/architecture/Auth/database.md); never remove one that code still uses.
+# Leave the list empty to scaffold every table of the database.
